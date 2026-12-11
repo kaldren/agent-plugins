@@ -1,0 +1,10 @@
+{
+  "name": "diagrams",
+  "description": "Diagram skills: animated-flow-diagram builds an interactive architecture diagram whose arrows play each scenario step by step, and exports it to MP4 and GIF.",
+  "author": {
+    "name": "Kaloyan"
+  },
+  "skills": [
+    "./skills/"
+  ]
+}

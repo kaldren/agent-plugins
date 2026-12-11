@@ -22,6 +22,11 @@
       "name": "devenv",
       "source": "./plugins/devenv",
       "description": "Local dev environment skills: parallel-worktrees gives every git worktree its own http://<name>.<app>.localhost dev server (Caddy), one shared DB, and auto-boot via Claude Code hooks, so several agents can build features in parallel."
+    },
+    {
+      "name": "diagrams",
+      "source": "./plugins/diagrams",
+      "description": "Diagram skills: animated-flow-diagram builds an interactive architecture diagram whose arrows play each scenario step by step, and exports it to MP4 and GIF."
     }
   ]
 }
